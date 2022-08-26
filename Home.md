@@ -2,7 +2,7 @@ Welcome to the webappsdailycheck wiki!
 ##############################################################################
 ## Created by Ajeetesh Parasar 
 ## Date : 02 Jul 2020
-## Email: Aparasar@cofcointernational.com 
+## Email:
 ##############################################################################
 
 
